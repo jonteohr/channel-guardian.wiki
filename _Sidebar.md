@@ -1,2 +1,2 @@
-1. [Setup](Setup)
-2. [Commands](Commands)
+1. [**Setup**](Setup)
+2. [**Commands**](Commands)
