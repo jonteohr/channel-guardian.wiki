@@ -1,1 +1,17 @@
-_Coming soon..._
+## Available commands
+_The prefix for all commands are `g!`_
+
+### Admin commands
+_The following commands are only available to members with the `Administrator` and `Manage channels` permissions._
+
+* `g!protect <#channel> <password>`  
+Protects the tagged `#channel` with the specified one-word `password`. Make sure that you actually _tag_ the channel by using `#` in before typing the channel name.  
+This will also edit permissions for the `@everyone` role, setting it to hidden for them.
+* `g!unprotect <#channel>`  
+Removes the password protection from the tagged channel. This will reset the permission back to its original state for the `@everyone` role.
+
+### Public commands
+_These commands are available to the public._
+
+* `g!password`  
+The bot will send a DM to the command author with instructions on how to gain access to a password protected channel. The author will have to know the password and server name. The bot will do the rest!
