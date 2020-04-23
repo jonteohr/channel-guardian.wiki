@@ -9,6 +9,8 @@ Protects the tagged `#channel` with the specified one-word `password`. Make sure
 This will also edit permissions for the `@everyone` role, setting it to hidden for them.
 * `g!unprotect <#channel>`  
 Removes the password protection from the tagged channel. This will reset the permission back to its original state for the `@everyone` role.
+* `g!settings list`  
+Lists all available bot-settings you can change for your server.
 
 ### Public commands
 _These commands are available to the public._
