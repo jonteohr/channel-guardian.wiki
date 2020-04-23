@@ -1,3 +1,34 @@
+# Bot setup
+### With Administrator permission
+Simply add the bot and use the [Commands](https://github.com/condolent/channel-guardian/wiki/Commands).
+
+### Without Administrator permission
+You can use the bot without Administrator permissions, however you will need to do some more setups.  
+Channel Guardian needs a few permissions. These permissions are listed below.
+
+1. Create a role named `Channel Guardian`
+2. Grant the required [server permissions](#Required-server-permissions) to that role.
+3. Assign the bot to the new role.
+4. Grant the role the required [channel permissions](#Required-channel-permissions) in the channel(s) you wish to password protect.
+5. Done!
+
+#### Required server permissions
+* Manage Server
+* Manage Roles
+* Manage Channels
+* Change Nickname
+* Read Text Channels & See Voice Channels
+* Send Messages
+* Read Message History
+* Connect
+
+#### Required channel permissions
+* Manage Channel
+* Manage Permissions
+* Read Messages
+
+---
+
 ## How to setup the dev environment 
 [![GitHub release (latest by date)](https://img.shields.io/github/v/release/condolent/channel-guardian)](https://github.com/condolent/channel-guardian/releases/latest)
 
