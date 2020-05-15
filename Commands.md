@@ -4,8 +4,8 @@ _The prefix for all commands are `g!`_
 ### Admin commands
 _The following commands are only available to members with the `Administrator` and `Manage channels` permissions._
 
-* `g!protect <#channel> <password>`  
-Protects the tagged `#channel` with the specified one-word `password`. Make sure that you actually _tag_ the channel by using `#` in before typing the channel name.  
+* `g!protect <password> <#channel>`  
+Protects the tagged `#channel` with the specified one-word `password`. If it's a Text Channel, then make sure you _tag_ it with the `#`-sign. If it's a voice channel, then simply type out its name.  
 This will also edit permissions for the `@everyone` role, setting it to hidden for them.
 * `g!unprotect <#channel>`  
 Removes the password protection from the tagged channel. This will reset the permission back to its original state for the `@everyone` role.
